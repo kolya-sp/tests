@@ -1,0 +1,31 @@
+# Build
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# NuGet
+packages/
+*.nupkg
+
+# OS garbage
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# JetBrains Rider
+.idea/
+
+# Test results
+TestResult*/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
